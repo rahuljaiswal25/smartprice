@@ -33,7 +33,7 @@ E-commerce sites (especially Amazon) actively block bots. When scraping fails, t
 
 For production use, consider:
 - **ScraperAPI** or **Bright Data** proxy rotation
-- **Playwright** with stealth plugin for JS-heavy pages  
+- **Playwright** with stealth plugin for JavaScript-heavy pages  
 - Official affiliate APIs where available  
 
 ## Project Structure
